@@ -37,7 +37,7 @@ Buscando aplicar habilidades probadas y conocimientos sólidos en una posición 
 ![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
 ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-
+![Kotlin](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=kotlin)
 <!-- Conecct section -->
 
 ## 📱 Contacto
@@ -54,7 +54,7 @@ Buscando aplicar habilidades probadas y conocimientos sólidos en una posición 
 
  
    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abermudez910827" alt="Gift's LangStat" /> 
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=abermudez910827&langs_count=10&show_icons=true&locale=en&layout=compact&theme=light" alt="Gift's language" height="192px"  width="500px"/>
+<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=abermudez910827&langs_count=10&show_icons=true&locale=en&layout=compact" alt="Gift's language" height="192px"  width="500px"/>
  
  
 <!-- THE END -->
